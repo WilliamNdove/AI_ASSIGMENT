@@ -2,8 +2,8 @@ README.md
 # K-Means Clustering Assignment - CMPG 313
 
 ## Student Information
-- **Name:** [YOUR NAME]
-- **Student Number:** [YOUR NUMBER]
+- **Name:** [WILLY]
+- **Student Number:** [45157995]
 - **Course:** CMPG 313 - Artificial Intelligence
 - **Date:** March 28, 2026
 
