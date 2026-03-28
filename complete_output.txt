@@ -1,0 +1,54 @@
+============================================================
+K-MEANS CLUSTERING OF DENSE NETWORK TOPOLOGY
+CMPG 313 - Artificial Intelligence Assignment
+============================================================
+
+[1] Generating network topology with 650 nodes...
+    Generated 650 nodes
+    Energy range: 10.64 - 100.00
+
+[2] Applying K-Means clustering (k=7)...
+    Cluster sizes: {0: np.int64(242), 1: np.int64(76), 2: np.int64(38), 3: np.int64(18), 4: np.int64(99), 5: np.int64(93), 6: np.int64(84)}
+
+[3] Generating visualizations for k=7...
+
+----------------------------------------
+ENERGY STATISTICS BY CLUSTER (k=7):
+----------------------------------------
+         count   mean    std    min     max
+cluster                                    
+0          242  45.81  13.43  10.64   74.21
+1           76  57.27  16.48  14.11  100.00
+2           38  64.39  20.99  12.93   89.95
+3           18  50.81  21.28  22.38   84.66
+4           99  38.50  11.39  15.00   67.65
+5           93  82.24  16.04  11.54  100.00
+6           84  40.96  12.91  14.45   70.69
+
+CRITICAL NODES (Lowest Energy in Each Cluster):
+ node_id cluster         x         y    energy
+     192       0 21.712750 20.540148 10.636334
+     509       5 58.508045 50.623351 11.537739
+     517       2 41.827380 15.244935 12.928609
+     419       1 53.031134 72.690700 14.111074
+     390       6 87.257666 81.664522 14.448399
+     315       4 85.298042 98.124486 15.000000
+     592       3 24.348230 98.778552 22.381952
+
+[4] Running K-Means with k=3...
+    Cluster sizes: {0: np.int64(248), 1: np.int64(152), 2: np.int64(250)}
+
+[5] Generating visualizations for k=3...
+
+----------------------------------------
+ENERGY STATISTICS BY CLUSTER (k=3):
+----------------------------------------
+         count   mean    std    min     max
+cluster                                    
+0          248  43.97  14.62  14.45   75.05
+1          152  74.56  21.03  11.54  100.00
+2          250  45.85  13.62  10.64   74.21
+
+============================================================
+ASSIGNMENT COMPLETED!
+============================================================
